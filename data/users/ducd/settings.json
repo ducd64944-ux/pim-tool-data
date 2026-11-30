@@ -1959,23 +1959,6 @@
   {
    "d": {
     "sua": {
-     "8980\t1037400000009\tlong_tskt_master": null,
-     "8980\t1037400000009\tmachine_weight_tskt_master": null,
-     "8980\t1037400000009\tthick_tskt_master": null,
-     "8980\t1037400000009\twide_tskt_master": null,
-     "8980\t1037400000010\tlong_tskt_master": null,
-     "8980\t1037400000010\tmachine_weight_tskt_master": null,
-     "8980\t1037400000010\tthick_tskt_master": null,
-     "8980\t1037400000010\twide_tskt_master": null
-    }
-   },
-   "luc": "2026-10-11 22:14:41",
-   "nhan": "Kiểm tra nhanh: sửa 8 ô",
-   "so": 8
-  },
-  {
-   "d": {
-    "sua": {
      "1982\t1213779000500\thigh_tskt_master": "Cao 8.18 cm",
      "1982\t1213779000500\thorizontal_tskt_master": "Ngang 78 cm",
      "1982\t4844147000248\thigh_tskt_master": "Cao 7.4 cm",
@@ -2172,9 +2155,30 @@
    "luc": "2026-10-30 16:33:38",
    "nhan": "Làm mới lô: xoá IMPORT, DATA SP, kết quả map, sửa tay",
    "so": 1
+  },
+  {
+   "d": {
+    "sua": {
+     "9758\t1317180000001\tmax_load_tskt_master": null,
+     "9758\t1317180000001\tweight_excluding_battery_tskt_master": null,
+     "9758\t1317180000001\tweight_including_battery_tskt_master": null,
+     "9758\t1317180000002\tmax_load_tskt_master": null,
+     "9758\t1317180000002\tweight_excluding_battery_tskt_master": null,
+     "9758\t1317180000002\tweight_including_battery_tskt_master": null,
+     "9758\t1317180000004\tmax_load_tskt_master": null,
+     "9758\t1317180000004\tweight_excluding_battery_tskt_master": null,
+     "9758\t1317180000004\tweight_including_battery_tskt_master": null,
+     "9758\t1317180000005\tmax_load_tskt_master": null,
+     "9758\t1317180000005\tweight_excluding_battery_tskt_master": null,
+     "9758\t1317180000005\tweight_including_battery_tskt_master": null
+    }
+   },
+   "luc": "2026-11-30 14:29:03",
+   "nhan": "Kiểm tra nhanh: sửa 12 ô",
+   "so": 12
   }
  ],
- "luc_luu": "2026-11-30 14:27:43",
+ "luc_luu": "2026-11-30 14:29:03",
  "nguoi_luu": "ducd",
  "rong": {
   "-": [
@@ -2198,5 +2202,18 @@
    ""
   ]
  },
- "sua": {}
+ "sua": {
+  "9758\t1317180000001\tmax_load_tskt_master": "120 kg",
+  "9758\t1317180000001\tweight_excluding_battery_tskt_master": "17.2 kg",
+  "9758\t1317180000001\tweight_including_battery_tskt_master": "20 kg",
+  "9758\t1317180000002\tmax_load_tskt_master": "120 kg",
+  "9758\t1317180000002\tweight_excluding_battery_tskt_master": "17.2 kg",
+  "9758\t1317180000002\tweight_including_battery_tskt_master": "20 kg",
+  "9758\t1317180000004\tmax_load_tskt_master": "120 kg",
+  "9758\t1317180000004\tweight_excluding_battery_tskt_master": "20.7 kg",
+  "9758\t1317180000004\tweight_including_battery_tskt_master": "23.5 kg",
+  "9758\t1317180000005\tmax_load_tskt_master": "120 kg",
+  "9758\t1317180000005\tweight_excluding_battery_tskt_master": "20.7 kg",
+  "9758\t1317180000005\tweight_including_battery_tskt_master": "23.5 kg"
+ }
 }
