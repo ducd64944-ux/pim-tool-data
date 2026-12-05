@@ -810,5 +810,19 @@
   "Thêm đơn vị": 0,
   "Tách xin data": 0,
   "Workspace": "ducpro"
+ },
+ {
+  "Biến đổi": 0,
+  "Chặn ô theo tên": 0,
+  "Cảnh báo": "• 6 SKU thiếu category_code | • 4 ô kích thước/khối lượng chưa có đơn vị | • 6 dòng không có trong file PIM | • 6 ô giá trị CMS bị MẤT khi map (xem 🧾 Đối soát)",
+  "File": "PIM_TSKT 2162 Loa_BIENTHE_20261205_1807.xlsx",
+  "Không/Đang cập nhật": 69,
+  "Lúc": "2026-12-05 18:07:05",
+  "Người xuất": "ducpro",
+  "Số dòng": 6,
+  "Sửa tay": 0,
+  "Thêm đơn vị": 0,
+  "Tách xin data": 0,
+  "Workspace": "ducpro"
  }
 ]
