@@ -1934,5 +1934,19 @@
   "Thêm đơn vị": 0,
   "Tách xin data": 0,
   "Workspace": "ducd"
+ },
+ {
+  "Biến đổi": 0,
+  "Chặn ô theo tên": 0,
+  "Cảnh báo": "• 1 SKU thiếu model_code | • 1 SKU thiếu category_code",
+  "File": "PIM_TSKT 9758 Xe đạp_BIENTHE_20261207_0922.xlsx",
+  "Không/Đang cập nhật": 41,
+  "Lúc": "2026-12-07 09:22:52",
+  "Người xuất": "ducd",
+  "Số dòng": 1,
+  "Sửa tay": 3,
+  "Thêm đơn vị": 0,
+  "Tách xin data": 0,
+  "Workspace": "ducd"
  }
 ]
