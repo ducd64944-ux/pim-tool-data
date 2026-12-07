@@ -1976,5 +1976,19 @@
   "Thêm đơn vị": 0,
   "Tách xin data": 0,
   "Workspace": "ducd"
+ },
+ {
+  "Biến đổi": 0,
+  "Chặn ô theo tên": 0,
+  "Cảnh báo": "• 1 SKU thiếu category_code | • 1 ô tool để trống trong khi PIM đang có | • 2 ô kích thước/khối lượng chưa có đơn vị",
+  "File": "PIM_TSKT 9758 Xe đạp_MODEL_20261207_1003.xlsx",
+  "Không/Đang cập nhật": 40,
+  "Lúc": "2026-12-07 10:03:22",
+  "Người xuất": "ducd",
+  "Số dòng": 1,
+  "Sửa tay": 0,
+  "Thêm đơn vị": 0,
+  "Tách xin data": 0,
+  "Workspace": "ducd"
  }
 ]
